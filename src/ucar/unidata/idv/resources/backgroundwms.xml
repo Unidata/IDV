@@ -125,15 +125,6 @@
       bbox="89.000000,-179.999996,-89.000000,179.999996"/>
 
   <wms
-      server="https://basemap.nationalmap.gov/arcgis/services/USGSImageryTopo/MapServer/WMSServer"
-      layer="0"
-      title="USGS Imagery Topo"
-      srs="CRS:84"
-      format="image/jpeg"
-      version="1.1.1"
-      bbox="89.000000,-179.999996,-89.000000,179.999996"/>
-
-  <wms
       server="https://basemap.nationalmap.gov/arcgis/services/USGSShadedReliefOnly/MapServer/WMSServer"
       layer="0"
       title="USGS Shaded Relief"
